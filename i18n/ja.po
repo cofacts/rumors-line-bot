@@ -911,6 +911,10 @@ msgstr[1] ""
 msgid "A video"
 msgstr ""
 
+#: src/liff/components/ArticleCard.svelte:94
+msgid "Video frames overview, 12 frames"
+msgstr ""
+
 #: src/liff/components/ArticleCard.svelte:42
 #: src/liff/components/ArticleCard.svelte:45
 #: src/liff/components/ViewedArticle.svelte:46

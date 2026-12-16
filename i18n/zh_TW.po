@@ -998,6 +998,10 @@ msgstr "抱歉我目前還不認得這個訊息，可是我還是想幫你查證
 msgid "A video"
 msgstr "影片一則"
 
+#: src/liff/components/ArticleCard.svelte:94
+msgid "Video frames overview, 12 frames"
+msgstr "影片畫面總覽，共 12 格"
+
 #: src/liff/components/ArticleCard.svelte:42
 #: src/liff/components/ArticleCard.svelte:45
 #: src/liff/components/ViewedArticle.svelte:46
