@@ -67,10 +67,6 @@
     max-width: 100%;
     max-height: 640px;
   }
-  .spritesheet {
-    width: 100%;
-    height: auto;
-  }
 </style>
 {#if text}
   <div class="measurerContainer">
@@ -89,7 +85,7 @@
     {:else}
       <!-- PREVIEW of a video is a JPEG of 12 frames in a 4 × 3 grid, shown whole. -->
       <img
-        class="spritesheet"
+        class="replacedContent"
         src={attachmentUrl}
         alt={t`Video frames overview, 12 frames`}
       />
