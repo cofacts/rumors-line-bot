@@ -69,18 +69,25 @@
 </Story>
 
 <Story name="Video">
-  Vertical
+  Horizontal (spritesheet 1280 × 540)
   <ArticleCard article={{
     ...DEFAULT_ARGS.article,
     articleType: 'VIDEO',
-    attachmentUrl: 'https://drive.google.com/uc?id=1SQ9lc1-ghzw-SL6Dyb_UMN6hAPBAckvK&confirm=t'
+    attachmentUrl: 'https://placehold.co/1280x540.jpg?text=4+%C3%97+3+frames'
   }} />
 
-  Horizontal
+  Vertical (spritesheet 400 × 540)
   <ArticleCard article={{
     ...DEFAULT_ARGS.article,
     articleType: 'VIDEO',
-    attachmentUrl: 'https://drive.google.com/uc?id=1DczThMYTmGV3GvDCAU2EPnhsBwVcoFQi&confirm=t'
+    attachmentUrl: 'https://placehold.co/400x540.jpg?text=4+%C3%97+3+frames'
+  }} />
+
+  No preview yet
+  <ArticleCard article={{
+    ...DEFAULT_ARGS.article,
+    articleType: 'VIDEO',
+    attachmentUrl: null
   }} />
 </Story>
 
